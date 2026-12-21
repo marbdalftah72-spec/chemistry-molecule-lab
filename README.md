@@ -114,3 +114,12 @@ must never replace official safety data sheets or institutional procedures.
 ## License
 
 MIT License.
+
+
+## 🖼️ Project Snapshot
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Chemistry%20Molecule%20Lab&fontSize=36&fontColor=ffffff&animation=fadeIn" alt="Chemistry Molecule Lab cover" width="100%"/></p>
+
+<p align="center"><a href="https://github.com/marbdalftah72-spec/chemistry-molecule-lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=chemistry-molecule-lab&theme=tokyonight&hide_border=true" alt="Chemistry Molecule Lab card"/></a></p>
+
+<p align="center"><a href="https://marbdalftah72-spec.github.io/portfolio/">🌐 Portfolio</a> · <a href="https://github.com/marbdalftah72-spec">GitHub Profile</a></p>
