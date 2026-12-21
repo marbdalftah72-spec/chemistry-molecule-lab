@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chemistry-molecule-lab"
+version = "1.0.0"
+description = "Standard-library-only chemistry platform: formulas, molecules, reactions, solutions, thermo, spectroscopy, inventory, CLI and API-like facade."
+authors = [{ name = "Ammar (AI Engineer)" }]
+classifiers = ["License :: OSI Approved :: MIT License"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+chemistry-molecule-lab = "chemistry_molecule_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
