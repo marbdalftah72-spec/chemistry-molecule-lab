@@ -40,7 +40,7 @@ No third-party packages are required. Python 3.10 or newer is enough.
 ## Quick start
 
 ```bash
-cd project53-chemistry-molecule-lab
+cd chemistry-molecule-lab
 export PYTHONPATH=src
 
 python -m chemistry_molecule_lab element Fe
@@ -99,7 +99,7 @@ examples/              runnable example script
 ## Running tests
 
 ```bash
-cd project53-chemistry-molecule-lab
+cd chemistry-molecule-lab
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
